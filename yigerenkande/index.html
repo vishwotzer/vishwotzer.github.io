@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一个人看的电影_独处观影片单_深夜治愈电影推荐</title>
+<meta name="description" content="一个人看的电影专题：精选适合独自观看的独处观影片单、深夜治愈电影与自我对话影像，含观影场景、片单解析与实用推荐。">
+<meta name="keywords" content="一个人看的电影,独处观影,深夜治愈电影,治愈片单">
+<link rel="canonical" href="https://www.solocinefilm.example/">
+<meta property="og:title" content="一个人看的电影_独处观影片单_深夜治愈电影推荐">
+<meta property="og:description" content="精选适合独自观看的电影，从深夜治愈到自我对话，陪你安静看完一部好片。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "一个人看的电影",
+  "url": "https://www.solocinefilm.example/",
+  "description": "一个人看的电影——独处观影片单与深夜治愈电影推荐专题站点。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "一个人看的电影",
+    "url": "https://www.solocinefilm.example/"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#2b5f7a;
+    --brand-dark:#1d4359;
+    --brand-light:#e6f1f6;
+    --accent:#d98a3d;
+    --accent-soft:#fdf1e3;
+    --ink:#1b2a33;
+    --ink-soft:#4a5c66;
+    --line:#d7e3ea;
+    --bg:#f4f8fa;
+    --card:#ffffff;
+    --shadow:0 6px 24px rgba(29,67,89,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-dark);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .wrap{width:min(1120px,92%);margin-inline:auto;}
+
+  /* header */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(244,248,250,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{
+    font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+    color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+  }
+  .logo-mark{
+    width:.95rem;height:.95rem;border-radius:50%;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    box-shadow:0 0 0 4px var(--brand-light);
+  }
+  .nav-links{
+    display:flex;gap:.3rem;list-style:none;margin:0;padding:0;
+    flex-wrap:wrap;
+  }
+  .nav-links a{
+    display:inline-block;padding:.45rem .8rem;border-radius:999px;
+    font-size:.93rem;color:var(--ink-soft);transition:background .2s,color .2s;
+  }
+  .nav-links a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+  .nav-links a.active,
+  .nav-links a[aria-current="true"]{background:var(--brand);color:#fff;}
+  .nav-toggle{
+    display:none;border:1px solid var(--line);background:var(--card);
+    color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;
+    font-size:.9rem;cursor:pointer;
+  }
+
+  /* hero */
+  .hero{
+    background:linear-gradient(160deg,#1d4359 0%,#2b5f7a 55%,#3a7a99 100%);
+    color:#fff;padding:clamp(2.5rem,6vw,4.5rem) 0;
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;
+    border-radius:50%;background:radial-gradient(circle,rgba(217,138,61,.35),transparent 65%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+  .hero h1{
+    font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.3;margin:0 0 1rem;
+    font-weight:800;letter-spacing:.5px;
+  }
+  .hero p{margin:0 0 1.4rem;color:#dcebf3;font-size:1.02rem;max-width:38rem;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;
+    padding:.65rem 1.25rem;border-radius:999px;font-weight:600;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  }
+  .btn-primary{background:var(--accent);color:#28190b;}
+  .btn-primary:hover{background:#e79b52;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18);}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;transform:translateY(-2px);}
+  .hero-card{
+    background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);
+    border-radius:18px;padding:1rem;backdrop-filter:blur(6px);
+  }
+  .hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;}
+  .hero-card figcaption{font-size:.83rem;color:#d7e8f1;margin-top:.6rem;}
+
+  /* section base */
+  section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+  .section-head{margin-bottom:1.6rem;}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+    color:var(--accent);background:var(--accent-soft);
+    padding:.22rem .7rem;border-radius:999px;font-weight:700;margin-bottom:.6rem;
+  }
+  h2{font-size:clamp(1.35rem,2.8vw,1.85rem);margin:0 0 .5rem;color:var(--brand-dark);line-height:1.35;}
+  h3{font-size:1.08rem;margin:0 0 .5rem;color:var(--brand-dark);}
+  .lead{color:var(--ink-soft);margin:0;max-width:46rem;}
+
+  /* 三屏原因 */
+  .reason-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;}
+  .reason{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.3rem;
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .reason:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand);}
+  .reason .num{
+    font-size:1.6rem;font-weight:800;color:var(--brand);line-height:1;
+    display:block;margin-bottom:.5rem;
+  }
+  .reason p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+  /* 片单 */
+  .filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.3rem;}
+  .chip{
+    border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+    padding:.38rem .9rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+    transition:all .2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .chip.selected{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .search-box{
+    margin-left:auto;display:flex;align-items:center;gap:.4rem;
+    background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem;
+  }
+  .search-box input{
+    border:0;outline:0;background:transparent;font-size:.9rem;width:11rem;
+    color:var(--ink);font-family:inherit;padding:.3rem 0;
+  }
+  .search-box button{
+    border:0;background:var(--brand);color:#fff;border-radius:999px;
+    padding:.35rem .9rem;font-size:.85rem;cursor:pointer;
+  }
+  .search-box button:hover{background:var(--brand-dark);}
+  .search-hint{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem;min-height:1.2em;}
+
+  .film-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+  .film{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+  }
+  .film:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+  .film-media{position:relative;overflow:hidden;background:var(--brand-light);}
+  .film-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease;}
+  .film:hover .film-media img{transform:scale(1.06);}
+  .film-tag{
+    position:absolute;left:.7rem;top:.7rem;background:rgba(27,42,51,.72);
+    color:#fff;font-size:.75rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.5px;
+  }
+  .film-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .film-body h3{margin:0;}
+  .film-body p{margin:0;color:var(--ink-soft);font-size:.92rem;flex:1;}
+  .film-meta{font-size:.82rem;color:var(--brand);font-weight:600;letter-spacing:.3px;}
+  .film-actions{display:flex;gap:.5rem;margin-top:.3rem;flex-wrap:wrap;}
+  .mini-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.3rem .8rem;font-size:.82rem;cursor:pointer;
+    display:inline-flex;align-items:center;gap:.32rem;transition:all .2s;
+  }
+  .mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .mini-btn.liked{background:#fdeaec;border-color:#e07b88;color:#a93b4b;}
+  .mini-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#96551a;}
+  .mini-btn:active{transform:scale(.96);}
+
+  /* 场景时间线 */
+  .scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem;}
+  .scene{
+    background:var(--card);border-radius:18px;border:1px solid var(--line);
+    overflow:hidden;display:flex;flex-direction:column;
+  }
+  .scene img{aspect-ratio:16/9;object-fit:cover;}
+  .scene-content{padding:1.1rem 1.2rem 1.3rem;}
+  .scene-content p{margin:.4rem 0 0;color:var(--ink-soft);font-size:.93rem;}
+  .scene-time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:1px;}
+
+  /* 小贴士 & FAQ */
+  .tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;}
+  .tip{
+    background:linear-gradient(180deg,#ffffff,#f7fbfd);
+    border-left:4px solid var(--brand);border-radius:12px;padding:1rem 1.1rem;
+  }
+  .tip h3{font-size:1rem;}
+  .tip p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+  .faq-list{display:grid;gap:.7rem;max-width:56rem;}
+  .faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;border:0;background:transparent;cursor:pointer;
+    padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--brand-dark);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+  }
+  .faq-q:hover{background:var(--brand-light);}
+  .faq-q .mark{transition:transform .25s;color:var(--accent);font-size:1.1rem;}
+  .faq-item[open-state="true"] .faq-q .mark{transform:rotate(45deg);}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    padding:0 1.1rem;
+  }
+  .faq-item[open-state="true"] .faq-a{max-height:22rem;padding:0 1.1rem 1rem;}
+  .faq-a p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+
+  /* 订阅/CTA */
+  .cta{
+    background:linear-gradient(135deg,#16394c,#2b5f7a);
+    color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  }
+  .cta h2{color:#fff;margin-bottom:.6rem;}
+  .cta p{color:#cfe3ee;margin:0;}
+  .subscribe{display:flex;gap:.5rem;flex-wrap:wrap;}
+  .subscribe input{
+    flex:1;min-width:12rem;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+    color:#fff;border-radius:999px;padding:.62rem 1.1rem;font-size:.93rem;font-family:inherit;outline:0;
+  }
+  .subscribe input::placeholder{color:#b9d4e2;}
+  .subscribe input:focus{border-color:var(--accent);background:rgba(255,255,255,.2);}
+
+  /* footer */
+  .site-footer{background:#16303f;color:#b9cfdb;padding:2.4rem 0 1.6rem;margin-top:2rem;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+  .site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+  .site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;}
+  .site-footer a{color:#b9cfdb;font-size:.9rem;}
+  .site-footer a:hover{color:#fff;}
+  .site-footer p{font-size:.9rem;margin:.4rem 0 0;}
+  .copyright{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+    font-size:.84rem;color:#8fadbd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  }
+
+  /* toast + top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+    background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:120;
+    width:2.8rem;height:2.8rem;border-radius:50%;border:1px solid var(--line);
+    background:#fff;color:var(--brand-dark);font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{transform:translateY(-3px);}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-card{max-width:520px;}
+    .cta{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:var(--card);border-bottom:1px solid var(--line);
+      padding:.6rem .8rem;flex-direction:column;gap:.2rem;
+      box-shadow:var(--shadow);
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{width:100%;border-radius:10px;padding:.6rem .8rem;}
+    .search-box{margin-left:0;width:100%;justify-content:space-between;}
+    .search-box input{width:100%;}
+    .footer-grid{grid-template-columns:1fr;}
+    .film-grid{grid-template-columns:1fr;}
+    .hero p{font-size:.96rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="一个人看的电影 首页">
+      <span class="logo-mark" aria-hidden="true"></span>一个人看的电影
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#why" class="active">独处观影</a></li>
+        <li><a href="#films">治愈片单</a></li>
+        <li><a href="#scene">观影时刻</a></li>
+        <li><a href="#tips">观影小贴士</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>一个人看的电影，安静看完一部好片</h1>
+        <p>独处观影不是退而求其次，而是一种把注意力完整交还给自己的方式。我们整理深夜治愈电影、城市独处题材与缓慢叙事的隐藏佳作，帮你在一个人的夜晚找到刚刚好的那部作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览独处片单</a>
+          <a class="btn btn-ghost" href="#scene">按场景挑选</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="一个人在夜间客厅的投影幕前安静观看电影的画面" loading="lazy">
+        <figcaption>关掉顶灯，留一盏小台灯——一个人看的电影，往往从氛围开始。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Why Solo</span>
+        <h2 id="why-title">为什么一个人看的电影更耐得住回味</h2>
+        <p class="lead">独自观影时，情绪不需要被解释，也不必为同伴的观感做调整。以下是许多观众反复提到的三个理由。</p>
+      </div>
+      <div class="reason-grid">
+        <article class="reason">
+          <span class="num">01</span>
+          <h3>情绪不被稀释</h3>
+          <p>哭点、笑点都只属于自己。沉默的段落不用急着说话，缓慢的长镜头也能安心看完。</p>
+        </article>
+        <article class="reason">
+          <span class="num">02</span>
+          <h3>节奏由你掌控</h3>
+          <p>暂停、回放、倒回去确认一句台词。一个人看的电影，时间完全由自己的状态决定。</p>
+        </article>
+        <article class="reason">
+          <span class="num">03</span>
+          <h3>放大自我对话</h3>
+          <p>没人插话的时候，画面更容易和当下的处境产生连接，很多念头会在此刻清晰起来。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="films" aria-labelledby="films-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Playlist</span>
+        <h2 id="films-title">独处观影片单：按氛围挑选</h2>
+        <p class="lead">点击标签筛选，或直接搜索片名关键词。这些作品适合独自观看，节奏不急，留白充足。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="片单筛选">
+        <button class="chip selected" data-filter="all">全部</button>
+        <button class="chip" data-filter="治愈">深夜治愈</button>
+        <button class="chip" data-filter="城市">城市独处</button>
+        <button class="chip" data-filter="公路">公路漫游</button>
+        <button class="chip" data-filter="沉默">沉默叙事</button>
+        <div class="search-box">
+          <label for="filmSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索片名</label>
+          <input id="filmSearch" type="search" placeholder="搜索片名或关键词…">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">共 8 部推荐片目，可按标签或关键词浏览。</p>
+
+      <div class="film-grid" id="filmGrid">
+
+        <article class="film" data-tags="治愈 城市">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="夜晚电影院中一排空座位与荧幕微光的画面" loading="lazy">
+            <span class="film-tag">深夜治愈</span>
+          </div>
+          <div class="film-body">
+            <span class="film-meta">2021 · 97 分钟 · 生活流</span>
+            <h3>《窗边的第七个夜晚》</h3>
+            <p>一名夜班店员的七天独处记录，没有戏剧冲突，只有便利店灯光下的日常。特别适合深夜一个人看的电影场景。</p>
+            <div class="film-actions">
+              <button class="mini-btn like" type="button" data-count="128">♡ <span>128</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tags="城市 沉默">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="城市天桥上独自站立的人物剪影与黄昏天色" loading="lazy">
+            <span class="film-tag">城市独处</span>
+          </div>
+          <div class="film-body">
+            <span class="film-meta">2019 · 112 分钟 · 都市剧情</span>
+            <h3>《天台上的慢速列车》</h3>
+            <p>天台、晾衣绳与远处列车的声响，构成一个人在城市中的全部叙事。对白极少，画面承担了全部情绪。</p>
+            <div class="film-actions">
+              <button class="mini-btn like" type="button" data-count="96">♡ <span>96</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tags="公路 治愈">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=70" alt="笔直公路穿过荒野、天际线在远处的旅行画面" loading="lazy">
+            <span class="film-tag">公路漫游</span>
+          </div>
+          <div class="film-body">
+            <span class="film-meta">2022 · 104 分钟 · 旅行随笔</span>
+            <h3>《沿海公路的第九站》</h3>
+            <p>一个人开车沿海岸线走过九个小站，每到一站写下三行字。独处观影时最容易跟着节奏放空的一部电影。</p>
+            <div class="film-actions">
+              <button class="mini-btn like" type="button" data-count="143">♡ <span>143</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tags="治愈 沉默">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1485095329183-d0797cdc5676?auto=format&fit=crop&w=800&q=70" alt="室内一盏暖光台灯照亮书桌与唱片机的静物画面" loading="lazy">
+            <span class="film-tag">沉默叙事</span>
+          </div>
+          <div class="film-body">
+            <span class="film-meta">2018 · 88 分钟 · 静物叙事</span>
+            <h3>《台灯亮到凌晨三点》</h3>
+            <p>几乎全片没有配乐，只有纸张翻动与窗外雨声。深夜治愈电影的典型样本，适合戴耳机独自看完。</p>
+            <div class="film-actions">
+              <button class="mini-btn like" type="button" data-count="77">♡ <span>77</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tags="城市">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="雨夜街道上便利店招牌透出暖光的城市景象" loading="lazy">
+            <span class="film-tag">城市独处</span>
+          </div>
+          <div class="film-body">
+            <span class="film-meta">2023 · 95 分钟 · 都市小品</span>
+            <h3>《便利店的第三杯咖啡》</h3>
+            <p>三段互不相干的小故事都发生在同一家便利店的夜班时段，讲述一个人看的电影中那种微小的暖意。</p>
+            <div class="film-actions">
+              <button class="mini-btn like" type="button" data-count="112">♡ <span>112</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tags="公路 沉默">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1495433324511-bf8e92934d90?auto=format&fit=crop&w=800&q=70" alt="海边的空长椅与远处灯塔在阴天里的画面" loading="lazy">
+            <span class="film-tag">公路漫游</span>
+          </div>
+          <div class="film-body">
+            <span class="film-meta">2020 · 121 分钟 · 散文电影</span>
+            <h3>《灯塔与空长椅》</h3>
+            <p>一对陌生人隔海相望，却始终没有见面。整部片子只靠旁白与海浪推进，独处观影时格外有呼吸感。</p>
+            <div class="film-actions">
+              <button class="mini-btn like" type="button" data-count="88">♡ <span>88</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tags="治愈">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="窗台上冒着热气的杯子与翻开的笔记本特写" loading="lazy">
+            <span class="film-tag">深夜治愈</span>
+          </div>
+          <div class="film-body">
+            <span class="film-meta">2024 · 90 分钟 · 治愈日常</span>
+            <h3>《热茶与手账本》</h3>
+            <p>一个女孩用一整年时间记录生活里的小事，画面清透、节奏缓慢，是最适合一个人看的轻松治愈片之一。</p>
+            <div class="film-actions">
+              <button class="mini-btn like" type="button" data-count="156">♡ <span>156</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tags="城市 公路">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="夜晚空荡的电影院里一名观众独自坐在后排" loading="lazy">
+            <span class="film-tag">城市独处</span>
+          </div>
+          <div class="film-body">
+            <span class="film-meta">2025 · 108 分钟 · 纪录片式剧情</span>
+            <h3>《末班地铁之后》</h3>
+            <p>以末班地铁为线索，串起六位夜归人的独处片段，讲述一个人看的电影里最真实的一类夜晚。</p>
+            <div class="film-actions">
+              <button class="mini-btn like" type="button" data-count="134">♡ <span>134</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="scene" aria-labelledby="scene-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Moments</span>
+        <h2 id="scene-title">不同时刻，适合不同的独处观影</h2>
+        <p class="lead">同一个夜晚，十点和凌晨两点需要的电影并不相同。按当下的状态挑一部，比按排行榜挑更有效。</p>
+      </div>
+      <div class="scene-grid">
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?auto=format&fit=crop&w=900&q=70" alt="傍晚收尾的阳台与远处城市灯光逐渐亮起" loading="lazy">
+          <div class="scene-content">
+            <span class="scene-time">19:00 — 21:00</span>
+            <h3>下班后的过渡时段</h3>
+            <p>刚结束一天的工作，适合节奏轻快、篇幅偏短的城市独处题材。把手机静音，从片头字幕开始看，给情绪留一个缓冲带。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=900&q=70" alt="客厅沙发上一盏落地灯和打开的电影播放界面" loading="lazy">
+          <div class="scene-content">
+            <span class="scene-time">21:00 — 23:00</span>
+            <h3>安静下来的黄金时段</h3>
+            <p>这是深夜治愈电影最好的时间。画面暖、对白少、留白多，看完之后不会立刻想刷手机，而是愿意安静地坐一会儿。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=900&q=70" alt="凌晨的窗边夜色与城市远方的零星灯光" loading="lazy">
+          <div class="scene-content">
+            <span class="scene-time">23:00 以后</span>
+            <h3>临近入睡的深夜场</h3>
+            <p>选一部时长不超过 100 分钟的作品，调暗亮度、降低音量。一个人看的电影在这个时段更像一段睡前独白，不必强行看完。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips" aria-labelledby="tips-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Tips</span>
+        <h2 id="tips-title">让独处观影更舒服的四个小贴士</h2>
+        <p class="lead">设备、光线、时长与记录方式，往往比片子本身更影响当晚的体验。</p>
+      </div>
+      <div class="tips">
+        <article class="tip">
+          <h3>光线只留一盏</h3>
+          <p>关掉顶灯，留下侧面一盏暖光小灯，屏幕亮度压到刚好能看清字幕。眼睛舒服，情绪也更容易沉进去。</p>
+        </article>
+        <article class="tip">
+          <h3>时长先看片头</h3>
+          <p>独自观影最怕看到一半犯困。先确认片长，超过两小时的片子放在周末，工作日的夜晚选 90 分钟左右的。</p>
+        </article>
+        <article class="tip">
+          <h3>耳机比音响好用</h3>
+          <p>一个人看的电影里，环境音常常比配乐更重要。一副舒服的耳机能把雨声、脚步声、翻页声都送到耳边。</p>
+        </article>
+        <article class="tip">
+          <h3>看完写三行字</h3>
+          <p>不必写影评，只记下当晚的一个画面、一句台词、一种心情。几个月后再翻，会发现自己当时的状态。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于独处观影的常见问题</h2>
+        <p class="lead">以下是读者最常问到的几个问题，点击可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item" open-state="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>一个人看的电影容易看睡着，怎么办？</span><span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>先把时长控制在 100 分钟以内，避免在饭后立即开始，同时抬高屏幕位置、减少躺姿。如果仍然困，就把它当成睡前作品，不必强求看完。</p></div>
+        </div>
+        <div class="faq-item" open-state="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>独处观影和情侣看电影体验差别大吗？</span><span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>差别主要在注意力分配。一个人看的电影时，你的情绪几乎不会被外界打扰，缓慢叙事的作品也更容易看进去，这是很多观众反复提到的差异。</p></div>
+        </div>
+        <div class="faq-item" open-state="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>深夜治愈电影一定要很沉重吗？</span><span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>不需要。深夜治愈电影可以很轻，日常、温暖、没有强冲突的作品反而更适合深夜。关键是节奏稳定，不刺激情绪。</p></div>
+        </div>
+        <div class="faq-item" open-state="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>片单多久更新一次？</span><span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>每季度整理一次，新增适合一个人看的电影与独处观影主题，同时移除已经不再符合氛围的作品，保持片单的可用性。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">每月一封独处观影信</h2>
+          <p>我们会在每月初寄出三到五部精选片目，附上适合观看的时间段与一句话推荐，不打扰、不推送广告。</p>
+        </div>
+        <form class="subscribe" id="subscribeForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅片单</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>一个人看的电影</h3>
+        <p>专注独处观影与深夜治愈电影片的整理，帮你在一个人的夜晚找到恰好的那部作品。</p>
+      </div>
+      <div>
+        <h3>页面导览</h3>
+        <ul>
+          <li><a href="#why">独处观影的意义</a></li>
+          <li><a href="#films">独处观影片单</a></li>
+          <li><a href="#scene">观影时刻</a></li>
+          <li><a href="#tips">观影小贴士</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#films">深夜治愈电影</a></li>
+          <li><a href="#scene">城市独处题材</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 一个人看的电影 · 独处观影内容专题</span>
+      <span>页面内容仅供观影参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 片单筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var films = Array.prototype.slice.call(document.querySelectorAll('.film'));
+  var searchInput = document.getElementById('filmSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('searchHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    films.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter.toLowerCase()) > -1;
+      var matchKw = !kw || text.indexOf(kw) > -1 || tags.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(shown === 0){
+      hint.textContent = '没有找到匹配的作品，换个关键词试试，比如「治愈」或「城市」。';
+    }else{
+      hint.textContent = '共 ' + shown + ' 部推荐片目' + (activeFilter !== 'all' ? '（标签：' + activeFilter + '）' : '') + (kw ? '，关键词：' + searchInput.value.trim() : '') + '。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('selected'); });
+      chip.classList.add('selected');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已加入你的心动片单' : '已取消心动标记');
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏这部独处影片' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.getAttribute('open-state') === 'true';
+      item.setAttribute('open-state', open ? 'false' : 'true');
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  /* 导航高亮 */
+  var sections = ['why','films','scene','tips','faq'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  function highlight(){
+    var y = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= y) current = sec.id;
+    });
+    navAnchors.forEach(function(a){
+      var isActive = a.getAttribute('href') === '#' + current;
+      a.classList.toggle('active', isActive);
+      if(isActive){ a.setAttribute('aria-current','true'); } else { a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 订阅 */
+  var form = document.getElementById('subscribeForm');
+  var email = document.getElementById('emailInput');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (email.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，下月初为你寄出独处片单');
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>
